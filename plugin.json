@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.citations",
+  "name": "Citations",
+  "version": "0.1.0",
+  "description": "BibTeX and Zotero citations in Markdown notes.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-citations"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-citations",
+  "icon": "icon.svg",
+  "category": "knowledge-management",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
